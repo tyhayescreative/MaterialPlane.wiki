@@ -1,1 +1,1 @@
-You probably want to refer to the (actual official wiki)[https://github.com/MaterialFoundry/MaterialPlane/wiki]
+You probably want to refer to the [actual official wiki](https://github.com/MaterialFoundry/MaterialPlane/wiki)
