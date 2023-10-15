@@ -1,6 +1,6 @@
 This gets Foundry talking to the sensor.  Though still haven't managed to calibrate properly.
 
-# Firmware and Software
+## Firmware and Software
 
 - Foundry Version: `11.313`
 - Module Version: `3.0.1`
@@ -10,16 +10,18 @@ This gets Foundry talking to the sensor.  Though still haven't managed to calibr
 # Foundry User Accounts
 
 - Gamemaster (GM).  Runs on GM's Laptop.
-- DTT. Runs on gaming PC connected to Table TV.  This is the account that should be connected to MP.
+- DTT. Runs on Gaming PC connected to Table TV.  This is the account that should be connected to MP.
 
 
 # Successful connection from Material Sensor to Foundry on the Forge via MC:
 
-- Material Companion running AS ADMIN on PC connected to DTT
-- DTT account logged into the game on the forge
+- Gaming PC connected to TV
+- Material Companion running AS ADMIN on Gaming PC
+- DTT account logged into the game on the forge on Gaming PC
 
 
 # MC Settings on GM Account:
+(actually client settings, so settings actually on on GM Laptop, rather than connected to the account)
 
 Active User: DTT
 Connect to Sensor: False
@@ -27,6 +29,7 @@ Use MC: True
 Material Companion IP Address: localhost:3001
 
 # MC settings on DTT account: 
+(actually client settings, so settings actually on on Gaming pc, rather than connected to the account)
 
 Active User: DTT
 Connect to Sensor: True
