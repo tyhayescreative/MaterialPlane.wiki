@@ -1,4 +1,4 @@
-This gets Foundry talking to the sensor.  Though still haven't managed to calibrate properly.
+This gets Foundry talking to the sensor.  Though still haven't managed to calibrate (but only had a brief attempt before deciding it was another day problem).
 
 ## Firmware and Software
 
