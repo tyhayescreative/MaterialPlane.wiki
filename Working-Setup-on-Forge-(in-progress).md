@@ -23,16 +23,16 @@ This gets Foundry talking to the sensor.  Though still haven't managed to calibr
 ## MC Settings on GM Account:
 (actually client settings, so settings actually on on GM Laptop, rather than connected to the account)
 
-Active User: DTT
-Connect to Sensor: False
-Use MC: True
-Material Companion IP Address: localhost:3001
+- Active User: DTT
+-Connect to Sensor: False
+-Use MC: True
+-Material Companion IP Address: localhost:3001
 
 ## MC settings on DTT account: 
 (actually client settings, so settings actually on on Gaming pc, rather than connected to the account)
 
-Active User: DTT
-Connect to Sensor: True
-Use MC: True
-Material Companion IP Address: localhost:3001
-- this one seems to be important - mixed content warning if try to connect via the ip address (including both attempts at local area address and public address)
+- Active User: DTT
+- Connect to Sensor: True
+- Use MC: True
+- Material Companion IP Address: localhost:3001
+-- this one seems to be important - mixed content warning if try to connect via the ip address (including both attempts at local area address and public address)
